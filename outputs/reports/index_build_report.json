@@ -1,0 +1,6 @@
+{
+  "source": "data/sample/sample_hr_policy.txt",
+  "page_or_section_count": 7,
+  "chunk_count": 7,
+  "index_dir": "outputs/vector_index"
+}
